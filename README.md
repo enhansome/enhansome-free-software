@@ -44,19 +44,19 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Audio
 
-* [Nuclear Music Player](https://nuclear.js.org/) - Streaming music player that finds music from free sources automatically. ([GNU AGPLv3](https://github.com/nukeop/nuclear/blob/master/LICENSE) ⭐ 19,039 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-01)
-* [LMMS](https://lmms.io/) - Complete digital audio workstation. ([GNU GPLv2+](https://github.com/LMMS/lmms/blob/master/LICENSE.txt) ⭐ 10,753 | 🐛 1,502 | 🌐 C++ | 📅 2026-11-29)
-* [mStream](http://mstream.io/) - Suite of software for syncing and streaming music across multiple devices. ([GNU GPLv3](https://github.com/IrosTheBeggar/mStream/blob/master/LICENSE) ⭐ 2,443 | 🐛 95 | 🌐 JavaScript | 📅 2026-11-30)
+* [Nuclear Music Player](https://nuclear.js.org/) - Streaming music player that finds music from free sources automatically. ([GNU AGPLv3](https://github.com/nukeop/nuclear/blob/master/LICENSE) ⭐ 19,053 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02)
+* [LMMS](https://lmms.io/) - Complete digital audio workstation. ([GNU GPLv2+](https://github.com/LMMS/lmms/blob/master/LICENSE.txt) ⭐ 10,757 | 🐛 1,502 | 🌐 C++ | 📅 2026-12-02)
+* [mStream](http://mstream.io/) - Suite of software for syncing and streaming music across multiple devices. ([GNU GPLv3](https://github.com/IrosTheBeggar/mStream/blob/master/LICENSE) ⭐ 2,445 | 🐛 95 | 🌐 JavaScript | 📅 2026-11-30)
 * [Audacity](http://www.audacityteam.org/) - Sound recording and post-processing. ([GNU GPLv2+](http://www.audacityteam.org/about/license/))
 * [Ardour](https://ardour.org/) - Digital Audio Workstation (DAW). ([GNU GPLv2](https://ardour.org/copying.html))
 * [Libre.fm](https://libre.fm/) - Stream, download, remix, and share music for free. ([GNU AGPLv3](https://git.gnu.io/gnu/gnu-fm/blob/master/COPYING))
 
 ### Command Line Tools
 
-* [asciinema](https://asciinema.org/) - Terminal session recorder. ([GNU GPLv3](https://github.com/asciinema/asciinema/blob/develop/LICENSE) ⭐ 17,999 | 🐛 13 | 🌐 Rust | 📅 2026-11-27)
+* [asciinema](https://asciinema.org/) - Terminal session recorder. ([GNU GPLv3](https://github.com/asciinema/asciinema/blob/develop/LICENSE) ⭐ 18,004 | 🐛 13 | 🌐 Rust | 📅 2026-11-27)
 * [ranger](https://ranger.github.io/) - Minimal, lightweight, and aesthetically pleasing file explorer for GNU/Linux. It runs in the terminal window, so it fits in well with window managers such as i3. vi key bindings allow for quick operations to be performed, including rename and delete. ([GNU GPLv3](https://github.com/ranger/ranger/blob/master/README.md) ⭐ 17,469 | 🐛 895 | 🌐 Python | 📅 2026-11-26)
 * [GNU stow](https://www.gnu.org/software/stow/) - GNU Stow is a symlink farm manager which takes distinct packages of software and/or data located in separate directories on the filesystem, and makes them appear to be installed in the same place. ([GNU GPLv3](https://github.com/ranger/ranger/blob/master/README.md) ⭐ 17,469 | 🐛 895 | 🌐 Python | 📅 2026-11-26)
-* [Clipboard](https://github.com/Slackadays/Clipboard) ⭐ 5,953 | 🐛 27 | 🌐 C++ | 📅 2026-05-06 - Cut, copy, and paste anything, anywhere, all from the command line. ([GNU GPLv3](https://github.com/Slackadays/Clipboard/blob/main/LICENSE) ⭐ 5,953 | 🐛 27 | 🌐 C++ | 📅 2026-05-06)
+* [Clipboard](https://github.com/Slackadays/Clipboard) ⭐ 5,954 | 🐛 27 | 🌐 C++ | 📅 2026-05-06 - Cut, copy, and paste anything, anywhere, all from the command line. ([GNU GPLv3](https://github.com/Slackadays/Clipboard/blob/main/LICENSE) ⭐ 5,954 | 🐛 27 | 🌐 C++ | 📅 2026-05-06)
 * [Kit CLI](https://github.com/jozu-ai/kitops?tab=readme-ov-file) ⭐ 1,455 | 🐛 57 | 🌐 Go | 📅 2026-11-30 - Open source MLOps tool that allows you to create, manage, run, and deploy ModelKits using Kitfiles. From packaging new models to deploying existing ones, Kit CLI lets you streamline workflows effortlessly. ([Apache License 2.0](https://github.com/jozu-ai/kitops/blob/main/LICENSE) ⭐ 1,455 | 🐛 57 | 🌐 Go | 📅 2026-11-30)
 * [Logdissect](https://github.com/dogoncouch/logdissect/) ⭐ 162 | 🐛 3 | 🌐 Python | 📅 2024-08-07 - CLI utility and Python API for analyzing log files and other data. ([MIT](https://github.com/dogoncouch/logdissect/blob/master/LICENSE) ⭐ 162 | 🐛 3 | 🌐 Python | 📅 2024-08-07)
 * [SimpleLocalize](https://github.com/simplelocalize/simplelocalize-cli) ⭐ 81 | 🐛 2 | 🌐 Java | 📅 2026-10-22 - Open source tool for managing i18n keys in software projects.
@@ -66,13 +66,13 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Communication
 
-* [Jitsi Meet](https://jitsi.org/jitsi-meet/) - Secure video conferencing and desktop sharing using WebRTC. ([Apache License 2.0](https://github.com/jitsi/jitsi-meet/blob/master/LICENSE) ⭐ 30,335 | 🐛 278 | 🌐 TypeScript | 📅 2026-12-01)
-* [Signal](https://signal.org/) - Private messaging and calling for desktop, Android, and iOS. ([GNU GPLv3](https://github.com/WhisperSystems/Signal-Android/blob/master/LICENSE) ⭐ 29,728 | 🐛 492 | 🌐 Kotlin | 📅 2026-11-23)
-* [Mail-in-a-Box](https://mailinabox.email/) - Easy-to-deploy mail server package for cloud computers. ([CC0](https://github.com/mail-in-a-box/mailinabox/blob/master/LICENSE) ⭐ 15,486 | 🐛 617 | 🌐 Python | 📅 2026-11-08)
+* [Jitsi Meet](https://jitsi.org/jitsi-meet/) - Secure video conferencing and desktop sharing using WebRTC. ([Apache License 2.0](https://github.com/jitsi/jitsi-meet/blob/master/LICENSE) ⭐ 30,341 | 🐛 241 | 🌐 TypeScript | 📅 2026-12-02)
+* [Signal](https://signal.org/) - Private messaging and calling for desktop, Android, and iOS. ([GNU GPLv3](https://github.com/WhisperSystems/Signal-Android/blob/master/LICENSE) ⭐ 29,735 | 🐛 493 | 🌐 Kotlin | 📅 2026-11-23)
+* [Mail-in-a-Box](https://mailinabox.email/) - Easy-to-deploy mail server package for cloud computers. ([CC0](https://github.com/mail-in-a-box/mailinabox/blob/master/LICENSE) ⭐ 15,488 | 🐛 616 | 🌐 Python | 📅 2026-11-08)
 * [Matrix](https://matrix.org/) - Open standard for decentralised, persistent, and interoperable communications. ([Apache License 2.0](https://github.com/matrix-org/synapse/blob/master/LICENSE) ⚠️ Archived)
-* [Tutanota](https://tutanota.com/) - Encrypted email at no cost with support for business accounts. ([GNU GPLv3](https://github.com/tutao/tutanota/blob/master/LICENSE.txt) ⭐ 8,228 | 🐛 960 | 🌐 TypeScript | 📅 2026-12-01)
-* [ProtonMail](https://protonmail.com/) - Secure web-based email service. ([MIT](https://github.com/ProtonMail/WebClient/blob/public/license.md) ⭐ 5,708 | 🐛 162 | 🌐 TypeScript | 📅 2026-12-01)
-* [Tox](https://tox.chat/) - Encrypted and distributed messaging platform with voice, video, and screen sharing. ([GNU GPLv3](https://github.com/TokTok/c-toxcore/blob/master/COPYING) ⭐ 2,711 | 🐛 215 | 🌐 C | 📅 2026-12-01)
+* [Tutanota](https://tutanota.com/) - Encrypted email at no cost with support for business accounts. ([GNU GPLv3](https://github.com/tutao/tutanota/blob/master/LICENSE.txt) ⭐ 8,233 | 🐛 956 | 🌐 TypeScript | 📅 2026-12-02)
+* [ProtonMail](https://protonmail.com/) - Secure web-based email service. ([MIT](https://github.com/ProtonMail/WebClient/blob/public/license.md) ⭐ 5,715 | 🐛 162 | 🌐 TypeScript | 📅 2026-12-02)
+* [Tox](https://tox.chat/) - Encrypted and distributed messaging platform with voice, video, and screen sharing. ([GNU GPLv3](https://github.com/TokTok/c-toxcore/blob/master/COPYING) ⭐ 2,712 | 🐛 215 | 🌐 C | 📅 2026-12-02)
 * [Conversations](https://conversations.im/) - XMPP/Jabber client for Android. ([GNU GPLv3](https://github.com/siacs/Conversations/blob/master/LICENSE))
 * [Gajim](https://gajim.org/) - XMPP/Jabber client for desktop. ([GNU GPLv3](https://dev.gajim.org/gajim/gajim/blob/master/COPYING))
 * [Mattermost](https://mattermost.com/) - Open source, private cloud alternative to Slack. ([Licensing](https://www.mattermost.org/licensing/))
@@ -80,9 +80,9 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### File Management
 
-* [Filestash](http://www.filestash.app) - A Dropbox-like web client where users can bring their own backend (FTP, SFTP, Webdav, S3, Minio, ...). ([GNU AGPLv3](https://github.com/mickael-kerjean/filestash/blob/master/LICENSE) ⭐ 14,943 | 🐛 135 | 🌐 Go | 📅 2026-11-27)
-* [WinSCP](https://github.com/winscp/winscp) ⭐ 3,993 | 🐛 1 | 🌐 C | 📅 2026-11-26 - SFTP and FTP client for Windows ([GNU GPLv3](https://github.com/winscp/winscp/blob/master/license.txt) ⭐ 3,993 | 🐛 1 | 🌐 C | 📅 2026-11-26)
-* [Mikochi](https://github.com/zer0tonin/Mikochi) ⭐ 384 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-25 - A web interface for browsing remote folders, managing files (uploading, deleting, renaming, downloading), and streaming directly to VLC/mpv. ([MIT](https://github.com/zer0tonin/Mikochi/blob/main/LICENSE) ⭐ 384 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-25)
+* [Filestash](http://www.filestash.app) - A Dropbox-like web client where users can bring their own backend (FTP, SFTP, Webdav, S3, Minio, ...). ([GNU AGPLv3](https://github.com/mickael-kerjean/filestash/blob/master/LICENSE) ⭐ 14,950 | 🐛 135 | 🌐 Go | 📅 2026-11-27)
+* [WinSCP](https://github.com/winscp/winscp) ⭐ 4,000 | 🐛 1 | 🌐 C | 📅 2026-11-26 - SFTP and FTP client for Windows ([GNU GPLv3](https://github.com/winscp/winscp/blob/master/license.txt) ⭐ 4,000 | 🐛 1 | 🌐 C | 📅 2026-11-26)
+* [Mikochi](https://github.com/zer0tonin/Mikochi) ⭐ 385 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-25 - A web interface for browsing remote folders, managing files (uploading, deleting, renaming, downloading), and streaming directly to VLC/mpv. ([MIT](https://github.com/zer0tonin/Mikochi/blob/main/LICENSE) ⭐ 385 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-25)
 * [7-Zip](http://7-zip.org/) - File archiver for creating and opening compressed files. ([GNU LGPLv2.1+](http://www.7-zip.org/faq.html))
 * [FileZilla](https://filezilla-project.org/) - Universal FTP solution. ([GNU GPLv2+](https://filezilla-project.org/license.php))
 
@@ -93,8 +93,8 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Graphics
 
-* [Pinta](https://pinta-project.com/) - Gtk# clone of Paint.NET. ([MIT](https://github.com/PintaProject/Pinta/blob/master/license-mit.txt) ⭐ 4,156 | 🐛 243 | 🌐 C# | 📅 2026-12-01)
-* [ExifCleaner](https://exifcleaner.com/) - GUI app to remove exif metadata from images and videos with simple drag and drop. ([MIT](https://github.com/szTheory/exifcleaner/blob/master/LICENSE) ⭐ 2,937 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-30)
+* [Pinta](https://pinta-project.com/) - Gtk# clone of Paint.NET. ([MIT](https://github.com/PintaProject/Pinta/blob/master/license-mit.txt) ⭐ 4,161 | 🐛 232 | 🌐 C# | 📅 2026-12-02)
+* [ExifCleaner](https://exifcleaner.com/) - GUI app to remove exif metadata from images and videos with simple drag and drop. ([MIT](https://github.com/szTheory/exifcleaner/blob/master/LICENSE) ⭐ 2,936 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-30)
 * [Piskel](http://www.piskelapp.com/) - Online sprite editor. ([Apache License 2.0](https://github.com/juliandescottes/piskel/blob/master/LICENSE) ⭐ 36 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29)
 * [Blender](https://www.blender.org/) - 3D creation suite for modeling, simulation, and animation. ([GNU GPLv2+](https://www.blender.org/about/license/))
 * [GIMP](http://www.gimp.org/) - Image manipulation software. ([GNU GPLv3](https://www.gimp.org/about/COPYING))
@@ -103,12 +103,12 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### IDEs
 
-* [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community) ⭐ 20,775 | 🐛 171 | 🌐 Java | 📅 2026-12-01 - Java/Android IDE with the goal of maximizing developer productivity. ([Apache License 2.0](https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt) ⭐ 20,775 | 🐛 171 | 🌐 Java | 📅 2026-12-01)
+* [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community) ⭐ 20,777 | 🐛 174 | 🌐 Java | 📅 2026-12-02 - Java/Android IDE with the goal of maximizing developer productivity. ([Apache License 2.0](https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt) ⭐ 20,777 | 🐛 174 | 🌐 Java | 📅 2026-12-02)
 * [Eclipse](https://www.eclipse.org/eclipseide/) - Extensible IDE that supports the latest Java versions as well as other languages. ([EPL](http://www.eclipse.org/legal/epl-v10.html))
 
 ### Office
 
-* [Open Office](https://github.com/apache/openoffice) ⭐ 1,274 | 🐛 11 | 🌐 C++ | 📅 2026-12-01 - Provides a full featured office productivity suite based on open standards. ([Apache License 2.0](https://github.com/apache/openoffice/blob/trunk/LICENSE) ⭐ 1,274 | 🐛 11 | 🌐 C++ | 📅 2026-12-01)
+* [Open Office](https://github.com/apache/openoffice) ⭐ 1,276 | 🐛 11 | 🌐 C++ | 📅 2026-12-02 - Provides a full featured office productivity suite based on open standards. ([Apache License 2.0](https://github.com/apache/openoffice/blob/trunk/LICENSE) ⭐ 1,276 | 🐛 11 | 🌐 C++ | 📅 2026-12-02)
 * [LibreOffice](https://www.libreoffice.org/) - Office suite with word processor, spreadsheet, and presentation programs. ([MPLv2](https://www.libreoffice.org/about-us/licenses/))
 * [Zathura](https://git.pwmt.org/pwmt/zathura) - Highly customizable and functional document viewer. It provides a minimalistic and space saving interface as well as an easy usage that mainly focuses on keyboard interaction. ([zlib License](https://git.pwmt.org/pwmt/zathura/raw/master/LICENSE))
 
@@ -122,7 +122,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Other
 
-* [OpenMapTiles](https://openmaptiles.org/) - Set of open-source tools for self-hosting of OpenStreetMap maps in more than 50 languages. It provides both raster as well as vector tiles, WMS and WMTS services for GIS programs, support for JavaScript viewers and mobile SDK. ([BSD](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) ⭐ 3,254 | 🐛 244 | 🌐 PLpgSQL | 📅 2026-07-29)
+* [OpenMapTiles](https://openmaptiles.org/) - Set of open-source tools for self-hosting of OpenStreetMap maps in more than 50 languages. It provides both raster as well as vector tiles, WMS and WMTS services for GIS programs, support for JavaScript viewers and mobile SDK. ([BSD](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) ⭐ 3,255 | 🐛 237 | 🌐 PLpgSQL | 📅 2026-07-29)
 * [IP2Trace](https://github.com/ip2location/ip2location-traceroute) ⭐ 27 | 🐛 0 | 🌐 C | 📅 2026-10-02 - A traceroute tools that displaying geolocation information using IP2Location database. ([MIT](https://github.com/ip2location/ip2location-traceroute/blob/master/LICENSE) ⭐ 27 | 🐛 0 | 🌐 C | 📅 2026-10-02)
 * [Disroot](https://disroot.org/) - Hosted versions of many of the services on this list. (Multiple licenses)
 * [ZeroNet](https://zeronet.io/) - Decentralized websites using Bitcoin cryptography and the BitTorrent network. ([GNU GPLv2](https://raw.githubusercontent.com/HelloZeroNet/ZeroNet/master/LICENSE))
@@ -130,23 +130,23 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Payments
 
-* [Electrum](https://electrum.org) - Lightweight Bitcoin client that provides wallet recovery, decentralized servers, and offline storage. ([MIT](https://github.com/spesmilo/electrum/blob/master/LICENCE) ⭐ 8,688 | 🐛 1,265 | 🌐 Python | 📅 2026-12-01)
+* [Electrum](https://electrum.org) - Lightweight Bitcoin client that provides wallet recovery, decentralized servers, and offline storage. ([MIT](https://github.com/spesmilo/electrum/blob/master/LICENCE) ⭐ 8,691 | 🐛 1,266 | 🌐 Python | 📅 2026-12-02)
 * [GNU Taler](https://taler.net) - Cash-like system for online payments. ([GNU GPL](https://taler.net/en/developers.html))
 
 ### Scientific Work
 
-* [JabRef](https://www.jabref.org) - Manages references and attached PDFs using BibTeX/BibLaTeX. Includes support for LibreOffice. ([MIT](https://github.com/JabRef/jabref/blob/master/LICENSE.md) ⭐ 4,931 | 🐛 471 | 🌐 Java | 📅 2026-12-01)
+* [JabRef](https://www.jabref.org) - Manages references and attached PDFs using BibTeX/BibLaTeX. Includes support for LibreOffice. ([MIT](https://github.com/JabRef/jabref/blob/master/LICENSE.md) ⭐ 4,935 | 🐛 466 | 🌐 Java | 📅 2026-12-02)
 * [DocEar](http://www.docear.org/) - Literature management using mind mapping technology. ([GNU GPLv2+](https://github.com/Docear/Desktop/blob/master/docear_framework/license.txt) ⭐ 306 | 🐛 236 | 🌐 Java | 📅 2026-10-13)
 
 ### Screencasting
 
-* [OBS Studio](https://obsproject.com/) - Screen recorder and video streaming application for all platforms. ([GNU GPLv2](https://github.com/jp9000/obs-studio/blob/master/COPYING) ⭐ 80,369 | 🐛 1,216 | 🌐 C | 📅 2026-11-29)
-* [ShareX](https://getsharex.com/) - Screen capture, file sharing and productivity tool. ([GNU GPLv3](https://github.com/ShareX/ShareX/blob/master/LICENSE.txt) ⭐ 41,564 | 🐛 656 | 🌐 C# | 📅 2026-12-01)
+* [OBS Studio](https://obsproject.com/) - Screen recorder and video streaming application for all platforms. ([GNU GPLv2](https://github.com/jp9000/obs-studio/blob/master/COPYING) ⭐ 80,435 | 🐛 1,223 | 🌐 C | 📅 2026-12-02)
+* [ShareX](https://getsharex.com/) - Screen capture, file sharing and productivity tool. ([GNU GPLv3](https://github.com/ShareX/ShareX/blob/master/LICENSE.txt) ⭐ 41,615 | 🐛 654 | 🌐 C# | 📅 2026-12-01)
 * [SimpleScreenRecorder](http://www.maartenbaert.be/simplescreenrecorder/) - Highly customisable GUI screencasting program. ([GNU GPLv3](http://www.maartenbaert.be/simplescreenrecorder/#license))
 
 ### Text Editors
 
-* [VS Code](https://github.com/microsoft/vscode) ⭐ 195,956 | 🐛 21,954 | 🌐 TypeScript | 📅 2026-12-01 - A source-code editor made by Microsoft ([MIT](https://github.com/microsoft/vscode/blob/main/LICENSE.txt) ⭐ 195,956 | 🐛 21,954 | 🌐 TypeScript | 📅 2026-12-01)
+* [VS Code](https://github.com/microsoft/vscode) ⭐ 196,053 | 🐛 21,978 | 🌐 TypeScript | 📅 2026-12-02 - A source-code editor made by Microsoft ([MIT](https://github.com/microsoft/vscode/blob/main/LICENSE.txt) ⭐ 196,053 | 🐛 21,978 | 🌐 TypeScript | 📅 2026-12-02)
 * [Atom](https://atom.io/) - Hackable text and source code editor. (Archived) ([MIT](https://raw.githubusercontent.com/atom/atom/master/LICENSE.md))
 * [Pulsar](https://pulsar-edit.dev/) - A Community-led Hyper-Hackable Text Editor. Forked from Atom. ([MIT](https://raw.githubusercontent.com/pulsar-edit/pulsar/master/LICENSE.md))
 * [Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor — and more. ([GNU GPL](http://www.free-soft.org/gpl_history/emacs_gpl.html))
@@ -156,7 +156,7 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Utilities
 
-* [Espanso](https://github.com/federico-terzi/espanso) ⭐ 14,863 | 🐛 598 | 🌐 Rust | 📅 2026-11-30 - A cross-playform text expander ([GNU GPLv3](https://github.com/federico-terzi/espanso/blob/master/LICENSE) ⭐ 14,863 | 🐛 598 | 🌐 Rust | 📅 2026-11-30)
+* [Espanso](https://github.com/federico-terzi/espanso) ⭐ 14,873 | 🐛 600 | 🌐 Rust | 📅 2026-11-30 - A cross-playform text expander ([GNU GPLv3](https://github.com/federico-terzi/espanso/blob/master/LICENSE) ⭐ 14,873 | 🐛 600 | 🌐 Rust | 📅 2026-11-30)
 * [Markdownify](https://markdownify.js.org) - A minimal Markdown editor. ([MIT](https://github.com/amitmerchant1990/electron-markdownify/blob/master/LICENSE.md) ⭐ 1,090 | 🐛 18 | 🌐 JavaScript | 📅 2026-01-12)
 * [Freeter](https://freeter.io/) - Freeter allows to gather everything you need for work in one place, organized by projects and workflows, and have a quick access to them. For Win, Linux, Mac OS. ([GNU GPLv3](https://github.com/FreeterApp/Freeter/blob/master/COPYING) ⭐ 1,032 | 🐛 14 | 🌐 TypeScript | 📅 2026-05-27)
 * [Search Deflector](https://spikespaz.com/search-deflector) - A small program that redirects searches made from the Windows Start Menu or Cortana to whatever browser and search engine you prefer. ([MIT](https://github.com/spikespaz/search-deflector/blob/master/LICENSE) ⚠️ Archived)
@@ -166,10 +166,10 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Video
 
-* [youtube-dl](https://rg3.github.io/youtube-dl/) - Feature-rich command line program to download videos from YouTube and other video sites. ([Unlicense](https://github.com/rg3/youtube-dl/blob/master/LICENSE) ⭐ 141,714 | 🐛 4,112 | 🌐 Python | 📅 2026-11-28)
-* [NewPipe](https://newpipe.schabi.org/) - Lightweight YouTube frontend for Android. ([GNU GPLv3](https://github.com/TeamNewPipe/NewPipe/blob/master/LICENSE) ⭐ 41,058 | 🐛 1,447 | 🌐 Java | 📅 2026-12-01)
-* [MPV](https://mpv.io/) - Customizable multimedia player with scripting support. ([GNU GPLv2](https://github.com/mpv-player/mpv/blob/master/LICENSE.GPL/) ⭐ 38,391 | 🐛 1,209 | 🌐 C | 📅 2026-11-29)
-* [Kodi](https://kodi.tv/) - Home Theater software and entertainment hub. ([GNU GPLv2](https://github.com/xbmc/xbmc/blob/master/README.md) ⭐ 21,584 | 🐛 659 | 🌐 C++ | 📅 2026-12-01)
+* [youtube-dl](https://rg3.github.io/youtube-dl/) - Feature-rich command line program to download videos from YouTube and other video sites. ([Unlicense](https://github.com/rg3/youtube-dl/blob/master/LICENSE) ⭐ 141,721 | 🐛 4,087 | 🌐 Python | 📅 2026-11-28)
+* [NewPipe](https://newpipe.schabi.org/) - Lightweight YouTube frontend for Android. ([GNU GPLv3](https://github.com/TeamNewPipe/NewPipe/blob/master/LICENSE) ⭐ 41,081 | 🐛 1,447 | 🌐 Java | 📅 2026-12-01)
+* [MPV](https://mpv.io/) - Customizable multimedia player with scripting support. ([GNU GPLv2](https://github.com/mpv-player/mpv/blob/master/LICENSE.GPL/) ⭐ 38,411 | 🐛 1,216 | 🌐 C | 📅 2026-11-29)
+* [Kodi](https://kodi.tv/) - Home Theater software and entertainment hub. ([GNU GPLv2](https://github.com/xbmc/xbmc/blob/master/README.md) ⭐ 21,585 | 🐛 642 | 🌐 C++ | 📅 2026-12-02)
 * [VLC](http://www.videolan.org/vlc/) - Multimedia player that supports a variety of audio and video formats. ([GNU GPLv3](http://www.videolan.org/videolan/))
 
 ### Virtualization
@@ -179,18 +179,18 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Web Applications
 
-* [Ghost](https://ghost.org/) - Hackable platform for building and running online publications. ([MIT](https://github.com/TryGhost/Ghost/blob/master/LICENSE) ⭐ 55,966 | 🐛 296 | 🌐 TypeScript | 📅 2026-12-01)
-* [Mastodon](https://joinmastodon.org/) - Decentralized social network server. ([GNU AGPLv3](https://github.com/tootsuite/mastodon/blob/master/LICENSE) ⭐ 50,628 | 🐛 4,630 | 🌐 Ruby | 📅 2026-12-01)
-* [Gogs](https://gogs.io/) - Lightweight, cross-platform, self-hosted Git service. ([MIT](https://github.com/gogits/gogs/blob/master/LICENSE) ⭐ 48,020 | 🐛 763 | 🌐 Go | 📅 2026-11-26)
-* [DocuSeal](https://www.docuseal.co/) - A platform to fill and sign digital documents. ([GNU AGPLv3](https://github.com/docusealco/docuseal/blob/master/LICENSE) ⭐ 19,208 | 🐛 132 | 🌐 Ruby | 📅 2026-11-30)
-* [Etherpad](http://etherpad.org/) - Collaborative document editing in real-time. ([Apache License 2.0](https://github.com/ether/etherpad-lite/blob/develop/LICENSE) ⭐ 18,641 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-01)
-* [Wallabag](https://wallabag.org/en) - Save and classify articles. Read them later. Freely. ([MIT](https://github.com/wallabag/wallabag/blob/master/COPYING.md) ⭐ 13,076 | 🐛 732 | 🌐 PHP | 📅 2026-12-01)
+* [Ghost](https://ghost.org/) - Hackable platform for building and running online publications. ([MIT](https://github.com/TryGhost/Ghost/blob/master/LICENSE) ⭐ 55,971 | 🐛 307 | 🌐 TypeScript | 📅 2026-12-02)
+* [Mastodon](https://joinmastodon.org/) - Decentralized social network server. ([GNU AGPLv3](https://github.com/tootsuite/mastodon/blob/master/LICENSE) ⭐ 50,653 | 🐛 4,657 | 🌐 Ruby | 📅 2026-12-02)
+* [Gogs](https://gogs.io/) - Lightweight, cross-platform, self-hosted Git service. ([MIT](https://github.com/gogits/gogs/blob/master/LICENSE) ⭐ 48,024 | 🐛 768 | 🌐 Go | 📅 2026-12-01)
+* [DocuSeal](https://www.docuseal.co/) - A platform to fill and sign digital documents. ([GNU AGPLv3](https://github.com/docusealco/docuseal/blob/master/LICENSE) ⭐ 19,212 | 🐛 132 | 🌐 Ruby | 📅 2026-11-30)
+* [Etherpad](http://etherpad.org/) - Collaborative document editing in real-time. ([Apache License 2.0](https://github.com/ether/etherpad-lite/blob/develop/LICENSE) ⭐ 18,641 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02)
+* [Wallabag](https://wallabag.org/en) - Save and classify articles. Read them later. Freely. ([MIT](https://github.com/wallabag/wallabag/blob/master/COPYING.md) ⭐ 13,085 | 🐛 732 | 🌐 PHP | 📅 2026-12-02)
 * [Phabricator](https://phacility.com/phabricator/) - Code management platform (similar to GitLab) built with PHP. ([Apache License 2.0](https://github.com/phacility/phabricator/blob/master/LICENSE) ⭐ 12,289 | 🐛 3 | 🌐 PHP | 📅 2026-11-20)
-* [Healthchecks](https://healthchecks.io/) - Cron job monitoring service. ([BSD 3-clause](https://github.com/healthchecks/healthchecks/blob/master/LICENSE) ⭐ 10,570 | 🐛 58 | 🌐 Python | 📅 2026-11-30)
-* [Weblate](https://weblate.org) - Translation management system with version control integration. ([GNU GPLv3](https://github.com/WeblateOrg/weblate/blob/master/COPYING) ⭐ 6,194 | 🐛 438 | 🌐 Python | 📅 2026-12-01)
-* [Lobsters](https://lobste.rs/) - Link aggregation and discussion with downvote explanations. ([BSD 3-clause](https://github.com/lobsters/lobsters/blob/master/LICENSE) ⭐ 4,863 | 🐛 221 | 🌐 Ruby | 📅 2026-11-30)
-* [Tolgee](https://tolgee.io) - Developer & translator friendly web-based localization platform. ([Apache License 2.0](https://github.com/tolgee/tolgee-platform/blob/main/LICENSE) ⭐ 4,166 | 🐛 217 | 🌐 TypeScript | 📅 2026-12-01)
-* [Dnote](https://www.getdnote.com/) - A simple command line notebook with multi-device sync and web interface. ([GNU AGPLv3](https://github.com/dnote/dnote/blob/master/licenses/AGPLv3.txt) ⭐ 3,103 | 🐛 31 | 🌐 Go | 📅 2026-11-30)
+* [Healthchecks](https://healthchecks.io/) - Cron job monitoring service. ([BSD 3-clause](https://github.com/healthchecks/healthchecks/blob/master/LICENSE) ⭐ 10,575 | 🐛 58 | 🌐 Python | 📅 2026-11-30)
+* [Weblate](https://weblate.org) - Translation management system with version control integration. ([GNU GPLv3](https://github.com/WeblateOrg/weblate/blob/master/COPYING) ⭐ 6,198 | 🐛 453 | 🌐 Python | 📅 2026-12-02)
+* [Lobsters](https://lobste.rs/) - Link aggregation and discussion with downvote explanations. ([BSD 3-clause](https://github.com/lobsters/lobsters/blob/master/LICENSE) ⭐ 4,863 | 🐛 221 | 🌐 Ruby | 📅 2026-12-02)
+* [Tolgee](https://tolgee.io) - Developer & translator friendly web-based localization platform. ([Apache License 2.0](https://github.com/tolgee/tolgee-platform/blob/main/LICENSE) ⭐ 4,166 | 🐛 219 | 🌐 TypeScript | 📅 2026-12-02)
+* [Dnote](https://www.getdnote.com/) - A simple command line notebook with multi-device sync and web interface. ([GNU AGPLv3](https://github.com/dnote/dnote/blob/master/licenses/AGPLv3.txt) ⭐ 3,105 | 🐛 32 | 🌐 Go | 📅 2026-11-30)
 * [Neocities](https://neocities.org/) - GeoCities for the modern world. ([BSD 2-clause](https://github.com/neocities/neocities/blob/master/LICENSE.txt) ⭐ 1,939 | 🐛 107 | 🌐 JavaScript | 📅 2026-11-13)
 * [Inventaire](https://inventaire.io/welcome) - Share books with friends and communities. ([GNU AGPLv3](https://github.com/inventaire/inventaire/blob/master/LICENSE.md) ⚠️ Archived)
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere. ([MIT](https://github.com/cloverleaf/web/blob/master/LICENSE) ⭐ 49 | 🐛 27 | 🌐 JavaScript | 📅 2025-07-01)
@@ -283,8 +283,8 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ### Other Lists
 
-* [Awesome Self-Hosted](https://github.com/Kickball/awesome-selfhosted) ⭐ 342,231 | 🐛 0 | 📅 2026-11-28 - List of FLOSS network services and web applications which can be hosted locally.
-* [Awesome Sysadmin](https://github.com/n1trux/awesome-sysadmin) ⭐ 35,867 | 🐛 0 | 📅 2026-10-22 - List of free software sysadmin tools.
+* [Awesome Self-Hosted](https://github.com/Kickball/awesome-selfhosted) ⭐ 342,614 | 🐛 0 | 📅 2026-11-28 - List of FLOSS network services and web applications which can be hosted locally.
+* [Awesome Sysadmin](https://github.com/n1trux/awesome-sysadmin) ⭐ 35,878 | 🐛 0 | 📅 2026-10-22 - List of free software sysadmin tools.
 * [Awesome Humane Tech](https://github.com/engagingspaces/awesome-humane-tech) ⚠️ Archived - List of projects focusing on ethics, transparency, and privacy.
 
 ### People
@@ -310,4 +310,4 @@ Software in this list is distributed under terms that allow anyone to use, modif
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
